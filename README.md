@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  I enjoy coding ヽ(^o^)ノ
+  I enjoy coding
 </p>
 
 <p align="center">
